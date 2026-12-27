@@ -39,7 +39,7 @@
   venue: Physics Education
   ref: 61(6), 065036
   doi: 10.1088/1361-6552/aec3ff
-  arxiv: "2608.05820"
+  # arxiv: "2608.05820"  (versione da aggiornare)
 
 - id: chatbots-relativity-inventory
   type: article
@@ -50,7 +50,7 @@
   venue: European Journal of Physics
   ref: 47(4), 045704
   doi: 10.1088/1361-6404/ae8c90
-  arxiv: "2605.09602"
+  # arxiv: "2605.09602"  (versione da aggiornare)
 
 - id: embodied-inquiry
   type: article
