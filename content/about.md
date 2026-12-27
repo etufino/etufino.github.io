@@ -2,7 +2,7 @@
 title: About
 description: Who I am and how I came to physics education research
 ---
-I am a fixed-term researcher (RTT) in physics education at the Department of Physical, Computer and Mathematical Sciences of the University of Modena and Reggio Emilia, where I have worked since 2025.
+I am a researcher (RTT) in physics education at the Department of Physical, Computer and Mathematical Sciences of the University of Modena and Reggio Emilia, where I have worked since 2025.
 
 I came to research by way of the classroom. I taught mathematics and physics in Italian secondary schools for many years, first in Milan and its province and then in Lodi. Before that I worked on European research projects in telecommunications at Siemens Mobile Communications. My first degree is in physics (theoretical solid state physics), from the University of Salerno.
 

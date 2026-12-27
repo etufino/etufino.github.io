@@ -7,7 +7,7 @@ A short version. [Publications](/publications/), [talks](/talks/) and [courses](
 ## Positions
 
 Since 2025
-: **Fixed-term researcher (RTT) in Physics Education**, Department of Physical, Computer and Mathematical Sciences, University of Modena and Reggio Emilia
+: **Researcher (RTT) in Physics Education**, Department of Physical, Computer and Mathematical Sciences, University of Modena and Reggio Emilia
 
 2024–2025
 : **Research fellow**, University of Padova, PRIN 2022 project ADELANTE
