@@ -1,7 +1,6 @@
 # Sito personale di Eugenio Tufino
 
 Sito statico in Hugo (provato con la versione 0.142.0), senza temi esterni. Testi in inglese, pagina "Per insegnanti" in italiano.
-Modello di partenza: la struttura di https://dannycaballero.info/ (grafica e testi sono originali).
 
 ## Vedere l'anteprima
 
