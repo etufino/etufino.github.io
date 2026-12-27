@@ -2,7 +2,7 @@
 title: Teaching
 description: University courses taught by Eugenio Tufino
 ---
-I have taught at university level since 2011. At the University of Modena and Reggio Emilia I am responsible for the Physics Education course in the master's degree, and in 2026/27 I also teach a module of Physics 1 to engineering students.
+I have taught at university level since 2011. At the University of Modena and Reggio Emilia I am responsible for the Physics Education course in the master's degree, and in 2026/27 I also teach a module of Physics 1 to engineering students. In the initial teacher education programme (*percorso 60 CFU*), which qualifies secondary school teachers, I teach physics education and laboratory courses.
 
 ## Courses
 
