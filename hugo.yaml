@@ -1,0 +1,27 @@
+baseURL: https://etufino.github.io/
+languageCode: en
+title: Eugenio Tufino
+disableKinds: [taxonomy, term]
+enableRobotsTXT: true
+
+params:
+  description: Physics education research at the University of Modena and Reggio Emilia
+  # Indirizzo diviso in due: nelle pagine appare con "at", mai per intero, per limitare lo spam
+  emailUser: eugenio.tufino
+  emailDomain: unimore.it
+  orcid: https://orcid.org/0000-0002-6784-3761
+  researchgate: https://www.researchgate.net/profile/Eugenio-Tufino
+  github: https://github.com/etufino
+  scholar: https://scholar.google.com/citations?user=5T3AGzsAAAAJ
+  photo: /img/eugenio-tufino.jpg   # file in static/img/; vuoto = nessuna foto
+
+menus:
+  main:
+    - {name: About, pageRef: /about, weight: 10}
+    - {name: Research, pageRef: /research, weight: 20}
+    - {name: Publications, pageRef: /publications, weight: 30}
+    - {name: Talks, pageRef: /talks, weight: 40}
+    - {name: Teaching, pageRef: /teaching, weight: 50}
+    - {name: Per insegnanti, pageRef: /per-insegnanti, weight: 60}
+    - {name: News, pageRef: /news, weight: 70}
+    - {name: CV, pageRef: /cv, weight: 80}

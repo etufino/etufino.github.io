@@ -1,0 +1,31 @@
+{{ define "main" }}
+<div class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</div>
+{{- $labels := dict "invited" "Invited" "keynote" "Keynote" "poster" "Poster" "workshop" "Workshop" }}
+{{- $talks := slice }}
+{{- $years := slice }}
+{{- range site.Data.talks }}
+  {{- if or hugo.IsDevelopment (not .confirm) }}
+    {{- $talks = $talks | append . }}
+    {{- $years = $years | append .year }}
+  {{- end }}
+{{- end }}
+{{- range (sort ($years | uniq) "value" "desc") }}
+{{- $year := . }}
+<h2>{{ $year }}</h2>
+<ul class="entries">
+  {{- range where $talks "year" $year }}
+  <li data-talk>
+    <span class="entry-title">{{ replace .title "'" "’" }}</span>
+    {{- with .english }}<span class="entry-meta">{{ . }}</span>{{ end }}
+    <span class="entry-meta">{{ replace .authors "E. Tufino" "<strong>E. Tufino</strong>" | safeHTML }}</span>
+    <span class="entry-meta">{{ .event }}{{ if ne (string .when) (string $year) }}, {{ .when }}{{ end }}
+      {{- with index $labels .kind }} <span class="tag">{{ . }}</span>{{ end }}
+      {{- if .confirm }} <span class="tag check">da confermare</span>{{ end }}</span>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}
+{{ end }}

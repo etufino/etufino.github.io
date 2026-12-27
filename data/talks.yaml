@@ -1,0 +1,194 @@
+# kind: invited | keynote | poster | workshop | talk
+# confirm: true = voce da confermare: si vede solo in anteprima.
+# Ordine: dal più recente.
+- year: 2026
+  when: 24 November 2026
+  kind: talk
+  title: "Tecnologie digitali e IA nella didattica della fisica: dalla scatola nera alla vigilanza epistemica"
+  english: "Digital technologies and AI in physics education: from the black box to epistemic vigilance"
+  authors: E. Tufino
+  event: Department of Physics, University of Trento
+- year: 2026
+  when: 5 November 2026
+  kind: workshop
+  title: L'intelligenza artificiale nella didattica della fisica
+  english: Artificial intelligence in physics education
+  authors: E. Tufino
+  event: Online workshop for teachers, PLS Trieste
+- year: 2026
+  when: 21 October 2026
+  kind: invited
+  title: "Il feedback prima del voto: rubriche e intelligenza artificiale per valutare il ragionamento nelle STEM"
+  english: "Feedback before grades: rubrics and AI for assessing reasoning in STEM"
+  authors: E. Tufino
+  event: Online seminar, course on assessment methods in STEM, University of Naples Federico II
+- year: 2026
+  when: 25 September 2026
+  kind: invited
+  title: "La risposta corretta non basta più: la didattica nell'era dell'AI"
+  english: "The correct answer is no longer enough: teaching in the age of AI"
+  authors: E. Tufino
+  event: Plenary talk, AI training programme for teaching and research staff, University of Perugia
+- year: 2026
+  when: 7 September 2026
+  kind: invited
+  title: Tecnologie digitali e IA nella didattica della fisica
+  english: Digital technologies and AI in physics education
+  authors: E. Tufino
+  event: SIF National Congress, Section on Physics Education and History of Physics
+- year: 2026
+  when: 6–10 July 2026
+  kind: talk
+  title: Performance and failure modes of AI chatbots on a novel concept inventory on relativity in classical mechanics
+  authors: E. Tufino, C. Giovanzana, A. Zamboni, P. Onorato, S. Oss
+  event: GIREP-MPTL 2026, University of Crete, Rethymno
+- year: 2026
+  when: 6 July 2026
+  kind: workshop
+  title: World Café on student-instructor interaction in physics labs
+  authors: P. Logman, I. Bearden, M. Alemani, S. Schellhammer, E. Tufino
+  event: GIREP Thematic Group LabTiP, GIREP-MPTL 2026, Rethymno (co-organiser, moderator of the AI table)
+- year: 2026
+  when: 26–27 June 2026
+  kind: talk
+  title: "Indagine embodied con l'AI come facilitatore: uno studio di caso esplorativo nella didattica della fisica"
+  english: "Embodied inquiry with AI as a facilitator: an exploratory case study in physics education"
+  authors: E. Tufino, P. Damiani
+  event: Stati Generali dell'Embodied Education, Reggio Emilia
+- year: 2026
+  when: 17 June 2026
+  kind: keynote
+  title: "When AI can solve problems and explain physics: What should science teachers learn?"
+  authors: E. Tufino
+  event: IOCES 2026, Session S6 Teacher Education
+- year: 2026
+  when: April 2026
+  kind: talk
+  title: "Towards a hybrid approach for AI consistency: combining human coding and text embeddings in Galilean relativity"
+  authors: E. Tufino
+  event: AI for Qualitative PER, University of Oslo
+- year: 2025
+  when: 14 November 2025
+  kind: talk
+  title: "Sfide e strategie nell'implementazione del framework ISLE nella scuola secondaria italiana: un'esperienza pratica"
+  english: "Challenges and strategies in implementing the ISLE framework in Italian secondary school: a practical experience"
+  authors: E. Tufino
+  event: AIF National Congress
+- year: 2025
+  when: October 2025
+  kind: talk
+  title: Implementation of Socratic AI tutors via RAG and role engineering in physics education
+  authors: E. Tufino
+  event: University of Potsdam
+- year: 2025
+  when: 30 June – 4 July 2025
+  kind: poster
+  title: "Introducing large language models (LLMs) in physics education: A module for future teachers"
+  authors: E. Tufino
+  event: GIREP-EPEC 2025, Leiden
+- year: 2025
+  when: 30 June – 4 July 2025
+  kind: talk
+  title: "Investigating the impact of digitally-enhanced laboratories on students' scientific abilities and experimental attitudes"
+  authors: G. Bozzo, L. Gabelli, P. Sapia, G. Surace, E. Tufino, G. Organtini
+  event: GIREP-EPEC 2025, Leiden
+- year: 2025
+  when: February 2025
+  kind: talk
+  title: "Didattica della fisica: apprendimento attivo e inquiry con l'approccio ISLE e i dispositivi con sensori"
+  english: "Physics education: active learning and inquiry with the ISLE approach and sensor-equipped devices"
+  authors: E. Tufino
+  event: Seminar, University of Calabria
+- year: 2024
+  when: 11 September 2024
+  kind: talk
+  title: "Prospettive recenti in didattica della fisica: apprendimento attivo e inquiry con l'approccio ISLE e i dispositivi con sensori"
+  english: "Recent perspectives in physics education: active learning and inquiry with the ISLE approach and sensor-equipped devices"
+  authors: E. Tufino
+  event: Seminar, University of Modena and Reggio Emilia
+- year: 2024
+  when: 10 September 2024
+  kind: talk
+  title: "Rinnovamento didattico nel rientro a scuola: applicazione del framework ISLE e nuove pratiche in fisica"
+  english: "Renewing teaching on returning to school: applying the ISLE framework and new practices in physics"
+  authors: E. Tufino
+  event: SIF National Congress
+- year: 2024
+  when: 26–30 August 2024
+  kind: poster
+  title: A simplified approach with FFT and smartphone in high school physics
+  authors: E. Tufino, L. Gratton, S. Oss
+  event: 4th World Conference on Physics Education, Kraków
+- year: 2024
+  when: March 2024
+  kind: talk
+  title: Didattica attiva con ISLE e dispositivi dotati di sensori
+  english: Active learning with ISLE and sensor-equipped devices
+  authors: E. Tufino
+  event: Viaggio nelle STEM, Provincial School Office of Lodi
+- year: 2023
+  when: "2023"
+  kind: talk
+  title: Some ISLE-based teaching-learning sequences as good practices of active learning
+  authors: E. Tufino, P. Onorato, S. Oss
+  event: GIREP Conference, Košice. Symposium on Active Teaching
+- year: 2023
+  when: "2023"
+  kind: talk
+  title: Integrating Python data analysis in an existing introductory laboratory course
+  authors: E. Tufino, S. Oss, M. Alemani
+  event: GIREP Conference, Košice
+- year: 2023
+  when: "2023"
+  kind: talk
+  title: Introduzione dell'analisi dei dati con Python nei corsi di laboratorio di fisica
+  english: Introducing Python data analysis in physics laboratory courses
+  authors: E. Tufino, S. Oss, M. Alemani
+  event: SIF National Congress, Salerno
+- year: 2023
+  when: "2023"
+  kind: talk
+  title: Prospettive recenti in didattica della fisica tramite l'adozione di tecnologie hardware e software nel laboratorio
+  english: Recent perspectives in physics education through hardware and software technologies in the laboratory
+  authors: E. Tufino, P. Onorato, S. Oss
+  event: CooFIS08
+- year: 2022
+  when: "2022"
+  kind: invited
+  title: E-CLASS survey and expert view in Italy
+  authors: E. Tufino
+  event: International Teaching Lab, Imperial College London
+- year: 2022
+  when: "2022"
+  kind: invited
+  title: Un percorso semplificato per introdurre la trasformata di Fourier tramite smartphone e altri dispositivi
+  english: A simplified path to the Fourier transform with smartphones and other devices
+  authors: E. Tufino, S. Oss, L. Gratton
+  event: SIF National Congress, Milan
+- year: 2022
+  when: "2022"
+  kind: talk
+  title: Didattica attiva con smartphone e dispositivi dotati di sensori
+  english: Active learning with smartphones and sensor-equipped devices
+  authors: E. Tufino, S. Oss, L. Gratton
+  event: AIF National Congress, Pavia
+- year: 2021
+  when: "2021"
+  kind: talk
+  title: The harmonic driven pendulum as a teaching example of integration of laboratory and computation
+  authors: E. Tufino, L. Gratton, S. Oss
+  event: Malta GIREP Webinar
+- year: 2021
+  when: "2021"
+  kind: talk
+  title: Valutazione dell'efficacia di un corso introduttivo di laboratorio di meccanica con Arduino e smartphone
+  english: Evaluating an introductory mechanics laboratory course with Arduino and smartphones
+  authors: E. Tufino, G. Organtini
+  event: SIF National Congress
+- year: 2021
+  when: "2021"
+  kind: talk
+  title: Esperimenti con lo smartphone per lo studio della radiazione di un corpo nero in un laboratorio a distanza
+  english: Smartphone experiments on black-body radiation in a distance laboratory
+  authors: E. Tufino, T. Rosi, C. Caprara, M. Malgieri, P. Onorato
+  event: SIF National Congress

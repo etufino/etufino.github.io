@@ -1,0 +1,429 @@
+# Unica fonte delle pubblicazioni: le pagine Publications, Research, Per insegnanti e la home leggono da qui.
+#
+# type:    article | proceedings | chapter | edited | preprint | material
+# link:    dal doi, altrimenti da arxiv, altrimenti da url
+# topic:   ai | lab | home | sequences | other
+# status:  under review = in revisione, con type: preprint e senza venue (la rivista non si nomina);
+#          accepted = accettato ma non uscito, con venue. Lo stato compare al posto dell'anno.
+#          Quando esce: togliere status, mettere type, data vera, venue, ref e doi.
+# confirm: true  = voce da confermare.
+#                  Si vede solo nell'anteprima locale (hugo server), mai nel sito pubblicato.
+#                  Quando la voce è confermata, togliere la riga.
+
+# ---------- Articoli ----------
+- id: ai-generativa-gdf
+  type: article
+  topic: ai
+  date: 2026-12-26  # provvisoria, serve solo per l'ordine
+  title: "Insegnare fisica con l'AI generativa: che cosa sa fare oggi, dove sbaglia e dove il lavoro resta umano"
+  authors: E. Tufino
+  venue: Giornale di Fisica
+  status: accepted
+
+- id: twenty-questions
+  type: article
+  topic: ai
+  date: 2026-12-20  # provvisoria, serve solo per l'ordine
+  title: "Demystifying the oracle: A “20 Questions” game to promote AI ethics and literacy"
+  authors: E. Tufino
+  venue: The Physics Teacher
+  status: accepted
+  arxiv: "2602.01254"
+
+- id: multi-agent-classroom
+  type: article
+  topic: ai
+  date: 2026-12-01
+  title: "A multi-agent AI classroom based on dual-process reasoning hazards: a pilot with prospective physics teachers"
+  authors: E. Tufino
+  venue: Physics Education
+  ref: 61(6), 065036
+  doi: 10.1088/1361-6552/aec3ff
+  arxiv: "2608.05820"
+
+- id: chatbots-relativity-inventory
+  type: article
+  topic: ai
+  date: 2026-08-01
+  title: Performance and failure modes of AI chatbots on a novel concept inventory on relativity in classical mechanics
+  authors: E. Tufino, C. Giovanzana, A. Zamboni, P. Onorato, S. Oss
+  venue: European Journal of Physics
+  ref: 47(4), 045704
+  doi: 10.1088/1361-6404/ae8c90
+  arxiv: "2605.09602"
+
+- id: embodied-inquiry
+  type: article
+  topic: ai
+  date: 2026-10-05
+  title: "Embodied inquiry with AI as facilitator: an exploratory case study"
+  authors: E. Tufino, P. Damiani
+  venue: Journal of Inclusive Methodology and Technology in Learning and Teaching
+  ref: 6(2)
+  arxiv: "2607.21349"
+
+- id: socratic-tutor
+  type: article
+  topic: ai
+  date: 2025-10-23
+  title: Creating a customisable Socratic AI physics tutor
+  authors: E. Tufino, B. Gregorcic
+  venue: Physics Education
+  ref: 60(6), 065037
+  doi: 10.1088/1361-6552/ae0d23
+
+- id: llm-python-activities
+  type: article
+  topic: ai
+  date: 2025-07-15
+  title: Exploring large language models (LLMs) through interactive Python activities
+  authors: E. Tufino
+  venue: Physics Education
+  ref: 60(5), 055003
+  doi: 10.1088/1361-6552/adea28
+
+- id: notebooklm-tutor
+  type: article
+  topic: ai
+  date: 2025-01-01
+  title: "NotebookLM as a Socratic physics tutor: Design and preliminary observations of a RAG-based tool"
+  authors: E. Tufino
+  venue: The Physics Educator
+  ref: 7, 2550014
+  doi: 10.1142/s2661339525500143
+
+- id: global-landscape-labs
+  type: article
+  topic: lab
+  date: 2024-09-20
+  title: Development of a global landscape of undergraduate physics laboratory courses
+  authors: G. Geschwind, M. Alemani, M. F. J. Fox, P. S. W. M. Logman, E. Tufino, H. J. Lewandowski
+  venue: Physical Review Physics Education Research
+  ref: 20(2), 020117
+  doi: 10.1103/physrevphyseducres.20.020117
+
+- id: python-data-analysis
+  type: article
+  topic: lab
+  date: 2024-06-17
+  title: Integrating Python data analysis in an existing introductory laboratory course
+  authors: E. Tufino, S. Oss, M. Alemani
+  venue: European Journal of Physics
+  ref: 45(4), 045707
+  doi: 10.1088/1361-6404/ad4fcc
+
+- id: approccio-inquiry
+  type: article
+  topic: sequences
+  date: 2024-04-01
+  title: Un approccio inquiry sistematico e integrato per apprendere la fisica
+  authors: E. Tufino
+  venue: Giornale di Fisica
+  ref: 65(2), 2024
+
+- id: glue-stick
+  type: article
+  topic: home
+  date: 2024-03-01
+  title: Selective light transmittance in a glue stick during a distance lab
+  authors: P. Onorato, T. Rosi, E. Tufino, S. Toffaletti, M. Malgieri
+  venue: The Physics Teacher
+  ref: 62(3), 219–222
+  doi: 10.1119/5.0096021
+
+- id: fft-two-experiments
+  type: article
+  topic: lab
+  date: 2023-09-12
+  title: Two simple experiments using FFT with digital devices in the introductory physics laboratory
+  authors: E. Tufino, L. Gratton, S. Oss
+  venue: The Physics Educator
+  ref: 5(3), 2350013
+  doi: 10.1142/s2661339523500130
+
+- id: climate-change-tls
+  type: article
+  topic: sequences
+  date: 2023-09-01
+  title: "A teaching-learning sequence about climate change: From theory to practice"
+  authors: S. Toffaletti, M. Di Mauro, M. Malgieri, T. Rosi, E. Tufino, P. Onorato, S. Oss
+  venue: American Journal of Physics
+  ref: 91(9), 676–684
+  doi: 10.1119/5.0137089
+
+- id: lab-at-home-trento
+  type: article
+  topic: home
+  date: 2023-01-01
+  title: "Bringing the physics laboratory at home: Tools and methodologies for distance learning at the University of Trento"
+  authors: P. Onorato, T. Rosi, E. Tufino, V. Ambrosini, S. Toffaletti, C. Caprara, M. Di Mauro, L. M. Gratton, S. Oss
+  venue: Il Nuovo Cimento C
+  ref: "2023"
+
+- id: arduino-smartphones-course
+  type: article
+  topic: lab
+  date: 2022-12-08
+  title: Effectiveness of a laboratory course with Arduino and smartphones
+  authors: G. Organtini, E. Tufino
+  venue: Education Sciences
+  ref: 12(12), 898
+  doi: 10.3390/educsci12120898
+
+- id: blackbody-remote
+  type: article
+  topic: home
+  date: 2022-01-02
+  title: Smartphone experiments to study the radiation of a black body in a remote laboratory
+  authors: E. Tufino, C. Caprara, T. Rosi, M. Malgieri, P. Onorato
+  venue: Il Nuovo Cimento C
+  ref: 45, 2022
+
+- id: home-kit
+  type: article
+  topic: home
+  date: 2022-01-01
+  title: "The laboratory in pandemic times: Design and test of a home kit"
+  authors: C. Caprara, T. Rosi, E. Tufino, V. Ambrosini, S. Toffaletti, P. Onorato
+  venue: Il Nuovo Cimento C
+  ref: 45, 2022
+
+- id: situazioni-problema
+  type: proceedings
+  topic: other
+  date: 2022-10-21
+  title: "Situazioni-problema, compiti di realtà e problemi autentici nell'insegnamento della matematica con l'uso delle calcolatrici grafiche in classe"
+  authors: F. Bologna, E. Tufino, I. Veronesi
+  venue: "Didattica della matematica come attività di ricerca in aula (Incontri con la matematica 36), Pitagora"
+  ref: 179–180
+  url: https://hdl.handle.net/11386/4812492
+
+- id: blackbody-smartphone
+  type: article
+  topic: home
+  date: 2021-05-31
+  title: "Quantitative experiments in a distance lab: studying blackbody radiation with a smartphone"
+  authors: P. Onorato, T. Rosi, E. Tufino, C. Caprara, M. Malgieri
+  venue: European Journal of Physics
+  ref: 42(4), 045103
+  doi: 10.1088/1361-6404/abfd3e
+
+- id: gamma-correction
+  type: article
+  topic: home
+  date: 2021-04-29
+  title: "Using smartphone cameras and ambient light sensors in distance learning: the attenuation law as experimental determination of gamma correction"
+  authors: P. Onorato, T. Rosi, E. Tufino, C. Caprara, M. Malgieri
+  venue: Physics Education
+  ref: 56(4), 045007
+  doi: 10.1088/1361-6552/abf5b0
+
+- id: quantum-dots
+  type: article
+  topic: other
+  date: 2001-03-14
+  title: Integrable systems on a sphere as models for quantum dots
+  authors: M. Salerno, S. De Filippo, E. Tufino, V. Z. Enolskii
+  venue: "Journal of Physics A: Mathematical and General"
+  ref: 34(11), 2311–2317
+  doi: 10.1088/0305-4470/34/11/322
+
+# ---------- Capitoli ----------
+- id: cultural-understanding
+  type: chapter
+  topic: other
+  date: 2025-10-09
+  title: "Cultural understanding of physics: Instruments and methods"
+  authors: M. Giliberti, G. Karwasz, L. Lovisetti, G. Organtini, T. Rosi, P. Onorato, S. Oss, G. Surace, E. Tufino
+  venue: Advancing Physics Education (Challenges in Physics Education)
+  ref: 177–197
+  doi: 10.1007/978-3-031-94207-5_11
+
+- id: greenhouse-tls
+  type: chapter
+  topic: sequences
+  date: 2025-07-15
+  title: "Effectively teaching the physical foundations of the greenhouse effect: Evolution of a TLS"
+  authors: A. Salmoiraghi, S. Toffaletti, M. Di Mauro, C. Fiorello, T. Rosi, E. Tufino, P. Onorato, S. Oss
+  venue: Connecting Physics Education Research and Practice (Challenges in Physics Education)
+  ref: 83–97
+  doi: 10.1007/978-3-031-86609-8_6
+
+- id: recent-perspectives-lab
+  type: chapter
+  topic: lab
+  date: 2025-07-14
+  title: Recent perspectives in physics education through the adoption of hardware and software technologies in the laboratory
+  authors: E. Tufino, T. Rosi, P. Onorato, S. Oss
+  venue: Connecting Physics Education Research and Practice (Challenges in Physics Education)
+  ref: 101–116
+  doi: 10.1007/978-3-031-86609-8_7
+
+- id: mechanics-lab-evaluation
+  type: chapter
+  topic: lab
+  date: 2024-12-17
+  title: Evaluation of the effectiveness of an introductory mechanics laboratory with Arduino and smartphone
+  authors: E. Tufino, G. Organtini
+  venue: Teaching and Learning Physics Effectively in Challenging Times (Challenges in Physics Education)
+  ref: 161–174
+  doi: 10.1007/978-3-031-72541-8_11
+
+- id: cosid-20
+  type: chapter
+  topic: home
+  date: 2023-12-22
+  title: "COSID-20: Design and testing of a home-kit for physics laboratory at a distance with future teachers"
+  authors: T. Rosi, G. Zendri, E. Tufino, S. Toffaletti, S. Oss, P. Onorato
+  venue: Physics Teacher Education (Challenges in Physics Education)
+  ref: 173–182
+  doi: 10.1007/978-3-031-44312-1_13
+
+# ---------- Atti di convegno ----------
+- id: cosmo-edu-lab
+  type: proceedings
+  topic: sequences
+  date: 2026-11-01
+  title: "Cosmo-Edu-Lab: An inquiry-based approach grounded in cosmological data for high schools"
+  authors: E. Panini, G. Goldoni, E. Bertuzzo, E. Tufino
+  venue: ICERI2026 Proceedings
+  ref: "0615"
+  doi: 10.21125/iceri.2026.0615
+
+- id: llm-module-teachers
+  type: proceedings
+  topic: ai
+  date: 2026-08-03
+  title: "Introducing large language models (LLMs) in physics education: A module for future teachers"
+  authors: E. Tufino
+  venue: "Journal of Physics: Conference Series"
+  ref: 3280, 012030
+  doi: 10.1088/1742-6596/3280/1/012030
+
+- id: adelante-tls
+  type: proceedings
+  topic: lab
+  date: 2026-08-02
+  title: "Designing and implementing TLSs for digitally enhanced physics labs: insights from the ADELANTE project"
+  authors: G. Bozzo, M. Carli, L. Gabelli, O. Pantano, P. Sapia, G. Surace, E. Tufino, G. Organtini
+  venue: "Journal of Physics: Conference Series"
+  ref: 3280, 012076
+  doi: 10.1088/1742-6596/3280/1/012076
+
+- id: adelante-impact
+  type: proceedings
+  topic: lab
+  date: 2026-08-01
+  title: "Investigating the impact of digitally-enhanced laboratories on students' scientific abilities and experimental attitudes"
+  authors: G. Bozzo, L. Gabelli, P. Sapia, G. Surace, E. Tufino, G. Organtini
+  venue: "Journal of Physics: Conference Series"
+  ref: 3280, 012061
+  doi: 10.1088/1742-6596/3280/1/012061
+
+- id: fft-high-school
+  type: proceedings
+  topic: lab
+  date: 2026-03-01
+  title: A simplified approach with FFT and smartphone in high school physics
+  authors: E. Tufino, L. Gratton, S. Oss
+  venue: "Journal of Physics: Conference Series"
+  ref: 3203, 012024
+  doi: 10.1088/1742-6596/3203/1/012024
+
+- id: jupyter-notebooks
+  type: proceedings
+  topic: lab
+  date: 2025-02-02
+  title: Using Jupyter Notebooks to foster computational skills and professional practice in an introductory physics lab course
+  authors: E. Tufino, S. Oss, M. Alemani
+  venue: "Journal of Physics: Conference Series"
+  ref: 2950, 012022
+  doi: 10.1088/1742-6596/2950/1/012022
+  arxiv: "2405.16675"
+
+- id: isle-modules
+  type: proceedings
+  topic: sequences
+  date: 2025-02-01
+  title: Exploring active learning in physics with ISLE-based modules in high school
+  authors: E. Tufino, P. Onorato, S. Oss
+  venue: "Journal of Physics: Conference Series"
+  ref: 2950, 012021
+  doi: 10.1088/1742-6596/2950/1/012021
+  arxiv: "2403.11583"
+
+- id: cosid-first-results
+  type: proceedings
+  topic: home
+  date: 2024-04-01
+  title: "First results using a Home-Kit designed in the COSID-20 project: teaching physics laboratory at a distance"
+  authors: T. Rosi, G. Zendri, E. Tufino, S. Toffaletti, S. Oss, P. Onorato
+  venue: "Journal of Physics: Conference Series"
+  ref: 2750, 012033
+  doi: 10.1088/1742-6596/2750/1/012033
+
+- id: driven-pendulum
+  type: proceedings
+  topic: lab
+  date: 2023-04-01
+  title: The harmonic driven pendulum as a teaching example of integration of laboratory and computation
+  authors: E. Tufino, S. Oss, L. Gratton
+  venue: "Journal of Physics: Conference Series"
+  ref: 2490, 012003
+  doi: 10.1088/1742-6596/2490/1/012003
+
+# ---------- Materiali e altri depositi ----------
+- id: dpt-classroom-software
+  type: material
+  topic: ai
+  date: 2026-11-26
+  title: DPT Classroom Simulation
+  authors: E. Tufino
+  venue: Zenodo
+  doi: 10.5281/zenodo.24561824
+
+- id: genai-what-is-changing
+  type: material
+  topic: ai
+  date: 2026-10-27
+  title: "Generative artificial intelligence and physics education: what is changing, and how fast"
+  authors: E. Tufino
+  venue: Zenodo
+  doi: 10.5281/zenodo.23696152
+
+- id: gem-materials
+  type: material
+  topic: ai
+  date: 2026-10-27
+  title: "Generative AI in physics teaching: Gem instructions, prompts and classroom materials"
+  authors: E. Tufino
+  venue: Zenodo
+  doi: 10.5281/zenodo.23685898
+
+- id: isle-tutor-script
+  type: material
+  topic: ai
+  date: 2026-06-11
+  title: "ISLE Problem-Solving AI Tutor (Gemini Gem): Full Instruction Script"
+  authors: E. Tufino
+  venue: Zenodo
+  doi: 10.5281/zenodo.20645862
+
+- id: sustainable-education-workshop
+  type: edited
+  topic: other
+  date: 2026-01-01
+  title: "International Scientific Workshop on Challenges of Sustainable Education: Proceedings"
+  authors: C. Fiorello, S. Galano, A. Salmoiraghi, E. Tufino (eds.)
+  venue: University of Trento
+  ref: ISBN 978-88-5541-147-9
+  doi: 10.15168/11572_473690
+
+# ---------- In revisione ----------
+- id: laser-cutting
+  type: preprint
+  topic: lab
+  date: 2026-12-15  # provvisoria, serve solo per l'ordine
+  title: Empowering Physics Teachers in Integrating Physics Experiments in Schools through Laser Cutting and 3D Printing Technologies
+  authors: M. Alemani, E. Tufino, G. Organtini
+  status: under review

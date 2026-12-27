@@ -1,0 +1,23 @@
+{{- /* Riceve le pagine di upcoming-pages.html. Il JS toglie gli eventi passati anche se il sito non viene rigenerato. */ -}}
+{{- with . }}
+<div class="coming">
+  <h2>Coming up</h2>
+  <ul class="entries">
+    {{- range first 3 . }}
+    <li data-until="{{ (time.AsTime .Params.until).Format "2006-01-02" }}">
+      <span class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+      <span class="entry-meta">{{ .Params.when }}</span>
+    </li>
+    {{- end }}
+  </ul>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const d = new Date();
+  const today = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, "0")).join("-");
+  document.querySelectorAll("[data-until]").forEach(e => { if (e.dataset.until < today) e.remove(); });
+  document.querySelectorAll("[data-after]").forEach(e => { e.hidden = e.dataset.after >= today; });
+  document.querySelectorAll(".coming").forEach(e => { e.hidden = !e.querySelector("li"); });
+});
+</script>
+{{- end }}

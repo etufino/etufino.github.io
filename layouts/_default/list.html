@@ -1,0 +1,21 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{- $upcoming := slice }}
+{{- if eq .Section "news" }}
+  {{- $upcoming = partial "upcoming-pages.html" . }}
+  {{- partial "coming-up.html" $upcoming }}
+  {{- with $upcoming }}<h2>Latest</h2>{{ end }}
+{{- end }}
+<ul class="entries">
+  {{- range .RegularPages.ByDate.Reverse }}
+  <li class="dated"{{ if in $upcoming . }} hidden data-after="{{ (time.AsTime .Params.until).Format "2006-01-02" }}"{{ end }}>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+    <div>
+      <span class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+      <span class="entry-meta">{{ .Summary | plainify }}</span>
+    </div>
+  </li>
+  {{- end }}
+</ul>
+{{ end }}

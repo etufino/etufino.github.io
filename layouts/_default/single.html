@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{- if .Params.toc }}
+<div class="with-toc">
+  <h1>{{ .Title }}</h1>
+  <nav class="toc" aria-label="{{ .Params.tocTitle | default "On this page" }}">
+    <p>{{ .Params.tocTitle | default "On this page" }}</p>
+    <ul>
+      {{- range .Fragments.Headings }}{{ range .Headings }}
+      <li><a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a></li>
+      {{- end }}{{ end }}
+    </ul>
+  </nav>
+  <article class="prose">
+    {{ .Content }}
+  </article>
+</div>
+<script>
+  // Segna nell'indice la sezione che si sta leggendo
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var heads = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+    var chosen = links.findIndex(function (a) { return a.hash === location.hash; }); // voce cliccata, finché non si scorre
+    function mark() {
+      var current = -1;
+      heads.forEach(function (h, i) { if (h.getBoundingClientRect().top <= 100) current = i; });
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = heads.length - 1;
+      if (chosen >= 0) current = chosen;
+      links.forEach(function (a, i) {
+        if (i === current) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+    }
+    links.forEach(function (a, i) { a.addEventListener('click', function () { chosen = i; mark(); }); });
+    ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(function (e) {
+      addEventListener(e, function () { chosen = -1; }, { passive: true });
+    });
+    addEventListener('scroll', mark, { passive: true });
+    addEventListener('resize', mark);
+    mark();
+  })();
+</script>
+{{- else }}
+<article class="prose">
+  <h1>{{ .Title }}</h1>
+  {{- if eq .Section "news" }}
+  <p class="entry-meta">{{ .Date.Format "2 January 2006" }}</p>
+  {{- end }}
+  {{ .Content }}
+</article>
+{{- end }}
+{{ end }}

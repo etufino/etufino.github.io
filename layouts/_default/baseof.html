@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ .Params.pageLang | default "en" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}, physics education research{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- with .OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">
+  {{- end }}
+  {{- with resources.Get "main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{- end }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {{- if hugo.IsDevelopment }}
+  <div class="draft-bar"><div class="wrap">Anteprima locale. Le voci con <span class="tag check">da confermare</span> non compaiono nel sito pubblicato.</div></div>
+  {{- end }}
+  <header class="site-head">
+    <div class="wrap">
+      <a class="site-name" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {{- $page := . }}
+        {{- range site.Menus.main }}
+        <a href="{{ .URL }}"{{ if hasPrefix $page.RelPermalink .URL }} aria-current="{{ if eq $page.RelPermalink .URL }}page{{ else }}true{{ end }}"{{ end }}{{ if eq .Name "Per insegnanti" }} lang="it"{{ end }}>{{ .Name }}</a>
+        {{- end }}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {{- block "main" . }}{{ end }}
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Department of Physical, Computer and Mathematical Sciences,<br>University of Modena and Reggio Emilia</p>
+      {{ partial "links.html" . }}
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll('a[data-u]').forEach(function (a) {
+      a.href = 'mail' + 'to:' + a.dataset.u + String.fromCharCode(64) + a.dataset.d;
+    });
+  </script>
+</body>
+</html>

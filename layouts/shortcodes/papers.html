@@ -1,0 +1,5 @@
+{{- /* {{< papers "ai" >}}: link a Publications già filtrata per argomento, con il numero di voci */ -}}
+{{- $topic := .Get 0 -}}
+{{- $n := len (where (partial "visible-pubs.html" .) "topic" $topic) -}}
+{{- if not $n }}{{ errorf "papers: nessuna pubblicazione per l'argomento %q in %s" $topic .Page.File.Path }}{{ end -}}
+<p class="more"><a href="{{ "/publications/" | relURL }}#{{ $topic }}">Publications on this topic</a> ({{ $n }})</p>

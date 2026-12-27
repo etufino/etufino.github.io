@@ -1,0 +1,13 @@
+{{- $url := .url | default "" -}}
+{{- with .arxiv }}{{ $url = printf "https://arxiv.org/abs/%s" . }}{{ end -}}
+{{- with .doi }}{{ $url = printf "https://doi.org/%s" . }}{{ end -}}
+<li data-topic="{{ .topic }}">
+  {{- $title := replace .title "'" "’" }}
+  <span class="entry-title">{{ if $url }}<a href="{{ $url }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</span>
+  <span class="entry-meta">{{ replace .authors "E. Tufino" "<strong>E. Tufino</strong>" | safeHTML }}</span>
+  <span class="entry-meta">{{ with .venue }}<em>{{ . }}</em>{{ end }}
+    {{- with .ref }} {{ . }}{{ end }}
+    {{- if .status }}{{ if .venue }}, {{ .status }}{{ else }}{{ humanize .status }}{{ end }}{{ else if not (in (string .ref) (string (time .date).Year)) }} ({{ (time .date).Year }}){{ end }}
+    {{- if and .arxiv (or .doi .status) }} <span class="entry-links">· <a href="https://arxiv.org/abs/{{ .arxiv }}">arXiv</a></span>{{ end }}
+    {{- if .confirm }} <span class="tag check">da confermare</span>{{ end }}</span>
+</li>

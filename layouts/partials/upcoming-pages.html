@@ -1,0 +1,9 @@
+{{- /* Notizie con "until" (ultimo giorno dell'evento) non ancora passato, dalla più vicina. */ -}}
+{{- $pages := slice -}}
+{{- range $p := where site.RegularPages "Section" "news" -}}
+  {{- with $p.Params.until -}}
+    {{- if ((time.AsTime .).AddDate 0 0 1).After now -}}{{- $pages = $pages | append $p -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $pages -}}{{- $pages = sort $pages "Params.until" -}}{{- end -}}
+{{- return $pages -}}

@@ -1,0 +1,67 @@
+{{ define "main" }}
+<div class="hero">
+  <div>
+    <h1>{{ site.Title }}</h1>
+    <div class="lead">{{ .Content }}</div>
+    {{ partial "links.html" . }}
+  </div>
+  {{- with site.Params.photo }}
+  <img src="{{ . | relURL }}" alt="Portrait of Eugenio Tufino">
+  {{- end }}
+</div>
+
+<figure class="trace">
+  <div>
+    {{ (resources.Get "trace.svg").Content | safeHTML }}
+    {{- range .Params.traceLabels }}
+    <span style="left: {{ .left }}%; top: {{ .top }}%" aria-hidden="true">{{ .text }}</span>
+    {{- end }}
+  </div>
+  <figcaption>{{ .Params.traceCaption | markdownify }}</figcaption>
+</figure>
+
+{{- with .Params.photos }}
+<figure class="photos">
+  <div>
+    {{- range . }}
+    <img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy">
+    {{- end }}
+  </div>
+  <figcaption>{{ $.Params.photosCaption | markdownify }}</figcaption>
+</figure>
+{{- end }}
+
+<div class="split">
+  <section>
+    <h2>Selected papers</h2>
+    <ul class="entries">
+      {{- $selected := .Params.selected }}
+      {{- range partial "visible-pubs.html" . }}{{ if in $selected .id }}
+      {{ partial "pub.html" . }}
+      {{- end }}{{ end }}
+    </ul>
+    <p class="more"><a href="{{ "publications/" | relURL }}">All publications</a></p>
+  </section>
+  <section>
+    {{- $news := where site.RegularPages "Section" "news" }}
+    {{- $upcoming := partial "upcoming-pages.html" . }}
+    {{- partial "coming-up.html" $upcoming }}
+    <h2>News</h2>
+    <ul class="entries">
+      {{- range $upcoming }}
+      <li hidden data-after="{{ (time.AsTime .Params.until).Format "2006-01-02" }}">
+        <span class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        <span class="entry-meta">{{ .Date.Format "January 2006" }}</span>
+      </li>
+      {{- end }}
+      {{- range first 4 (complement $upcoming $news) }}
+      <li>
+        <span class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        <span class="entry-meta">{{ .Date.Format "January 2006" }}</span>
+      </li>
+      {{- end }}
+    </ul>
+    <p class="more"><a href="{{ "news/" | relURL }}">All news</a></p>
+  </section>
+</div>
+{{ end }}

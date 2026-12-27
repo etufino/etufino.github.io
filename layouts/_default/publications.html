@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{- $pubs := partial "visible-pubs.html" . }}
+<div class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</div>
+<div class="filters" role="group" aria-label="Filter by topic" hidden>
+  <button type="button" data-filter="" aria-pressed="true">All topics</button>
+  {{- range .Params.topics }}
+  <button type="button" data-filter="{{ .key }}" aria-pressed="false">{{ .label }}</button>
+  {{- end }}
+</div>
+{{- range .Params.groups }}
+{{- $items := where $pubs "type" .key }}
+{{- if $items }}
+<section data-group>
+  <h2>{{ .label }}</h2>
+  <ul class="entries">
+    {{- range $items }}
+    {{ partial "pub.html" . }}
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{- end }}
+<script>
+  (function () {
+    var bar = document.querySelector('.filters');
+    var buttons = bar.querySelectorAll('button');
+    bar.hidden = false;
+    function apply(topic) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === topic)); });
+      document.querySelectorAll('[data-group]').forEach(function (g) {
+        var shown = 0;
+        g.querySelectorAll('li[data-topic]').forEach(function (li) {
+          li.hidden = topic !== '' && li.dataset.topic !== topic;
+          if (!li.hidden) shown++;
+        });
+        g.hidden = shown === 0;
+      });
+    }
+    bar.addEventListener('click', function (e) {
+      if (!e.target.matches('button')) return;
+      apply(e.target.dataset.filter);
+      history.replaceState(null, '', location.pathname + (e.target.dataset.filter ? '#' + e.target.dataset.filter : ''));
+    });
+    // /publications/#ai apre la pagina già filtrata
+    function fromAddress() {
+      var topic = location.hash.slice(1);
+      if ([].some.call(buttons, function (b) { return b.dataset.filter === topic; })) apply(topic);
+    }
+    addEventListener('hashchange', fromAddress);
+    fromAddress();
+  })();
+</script>
+{{ end }}

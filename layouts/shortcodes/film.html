@@ -1,0 +1,5 @@
+{{- /* {{< film url="https://..." img="/img/x.jpg" alt="..." >}}didascalia{{< /film >}} */ -}}
+<figure class="film">
+  <a href="{{ .Get "url" }}"><img src="{{ .Get "img" | relURL }}" alt="{{ .Get "alt" }}" width="1200" height="630" loading="lazy"></a>
+  <figcaption>{{ .Inner | .Page.RenderString }}</figcaption>
+</figure>

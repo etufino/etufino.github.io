@@ -1,0 +1,8 @@
+{{- /* Pubblicazioni visibili, dalla più recente. Quelle con confirm: true solo in anteprima locale. */ -}}
+{{- $out := slice -}}
+{{- range site.Data.publications -}}
+  {{- if or hugo.IsDevelopment (not .confirm) -}}
+    {{- $out = $out | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort $out "date" "desc") -}}

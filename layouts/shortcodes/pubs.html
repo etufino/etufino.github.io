@@ -1,0 +1,14 @@
+{{- /* {{< pubs topic="ai" >}} oppure {{< pubs ids="socratic-tutor,isle-modules" >}} */ -}}
+{{- $topic := .Get "topic" -}}
+{{- $ids := slice -}}
+{{- with .Get "ids" }}{{ $ids = split . "," }}{{ end -}}
+{{- $known := slice -}}
+{{- range site.Data.publications }}{{ $known = $known | append .id }}{{ end -}}
+{{- range $ids }}{{ if not (in $known .) }}{{ errorf "pubs: id sconosciuto %q in %s" . $.Page.File.Path }}{{ end }}{{ end -}}
+<ul class="entries">
+{{- range partial "visible-pubs.html" . }}
+  {{- if or (and $topic (eq .topic $topic)) (in $ids .id) }}
+  {{ partial "pub.html" . }}
+  {{- end }}
+{{- end }}
+</ul>
