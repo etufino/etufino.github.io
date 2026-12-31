@@ -2,6 +2,7 @@
 #
 # type:    article | proceedings | chapter | edited | preprint | material
 # link:    dal doi, altrimenti da arxiv, altrimenti da url
+# arxiv:   solo finché il lavoro non è uscito; quando esce sulla rivista si toglie e resta il link alla rivista
 # topic:   ai | lab | home | sequences | other
 # status:  under review = in revisione, con type: preprint e senza venue (la rivista non si nomina);
 #          accepted = accettato ma non uscito, con venue. Lo stato compare al posto dell'anno.
@@ -60,7 +61,7 @@
   authors: E. Tufino, P. Damiani
   venue: Journal of Inclusive Methodology and Technology in Learning and Teaching
   ref: 6(2)
-  arxiv: "2607.21349"
+  url: https://www.inclusiveteaching.it/index.php/inclusiveteaching/article/view/746
 
 - id: socratic-tutor
   type: article
@@ -154,11 +155,12 @@
 - id: lab-at-home-trento
   type: article
   topic: home
-  date: 2023-01-01
+  date: 2023-11-15
   title: "Bringing the physics laboratory at home: Tools and methodologies for distance learning at the University of Trento"
   authors: P. Onorato, T. Rosi, E. Tufino, V. Ambrosini, S. Toffaletti, C. Caprara, M. Di Mauro, L. M. Gratton, S. Oss
   venue: Il Nuovo Cimento C
-  ref: "2023"
+  ref: 46(6), 204
+  doi: 10.1393/ncc/i2023-23204-9
 
 - id: arduino-smartphones-course
   type: article
@@ -173,20 +175,22 @@
 - id: blackbody-remote
   type: article
   topic: home
-  date: 2022-01-02
+  date: 2022-08-17
   title: Smartphone experiments to study the radiation of a black body in a remote laboratory
   authors: E. Tufino, C. Caprara, T. Rosi, M. Malgieri, P. Onorato
   venue: Il Nuovo Cimento C
-  ref: 45, 2022
+  ref: 45(6), 231
+  doi: 10.1393/ncc/i2022-22231-4
 
 - id: home-kit
   type: article
   topic: home
-  date: 2022-01-01
+  date: 2022-08-18
   title: "The laboratory in pandemic times: Design and test of a home kit"
   authors: C. Caprara, T. Rosi, E. Tufino, V. Ambrosini, S. Toffaletti, P. Onorato
   venue: Il Nuovo Cimento C
-  ref: 45, 2022
+  ref: 45(6), 215
+  doi: 10.1393/ncc/i2022-22215-4
 
 - id: situazioni-problema
   type: proceedings
@@ -339,7 +343,6 @@
   venue: "Journal of Physics: Conference Series"
   ref: 2950, 012022
   doi: 10.1088/1742-6596/2950/1/012022
-  arxiv: "2405.16675"
 
 - id: isle-modules
   type: proceedings
@@ -350,7 +353,6 @@
   venue: "Journal of Physics: Conference Series"
   ref: 2950, 012021
   doi: 10.1088/1742-6596/2950/1/012021
-  arxiv: "2403.11583"
 
 - id: cosid-first-results
   type: proceedings

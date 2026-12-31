@@ -139,6 +139,12 @@
   authors: E. Tufino, S. Oss, M. Alemani
   event: GIREP Conference, Košice
 - year: 2023
+  when: 3–7 July 2023
+  kind: talk
+  title: Physics with smartphones and Arduino
+  authors: G. Organtini, G. Surace, E. Tufino
+  event: GIREP Conference, Košice
+- year: 2023
   when: "2023"
   kind: talk
   title: Introduzione dell'analisi dei dati con Python nei corsi di laboratorio di fisica
